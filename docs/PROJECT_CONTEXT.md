@@ -34,7 +34,7 @@ El primer equipo se denomina públicamente «Malibú Hacendado» y el otro equip
 
 ## Arquitectura actual
 
-Cambio aprobado para despliegue el 2026-11-04: `/` contiene una portada 3D sin scroll; la página editorial anterior se conserva en `/inicio/`. Las rutas de las páginas existentes permanecen estables. Los antiguos fragmentos `/#…` se resuelven mediante `js/entrada-route.js`. Configuración en `MALIBU_CONFIG.entrance`, escena en `js/entrada-scene.js`, carga progresiva en `js/entrada.js` y estilos aislados en `css/entrada.css`. Ver `PORTADA_3D.md` para límites, dependencia y pruebas. No confundir este estado local con producción.
+Publicado y verificado el 2026-11-04, commit `7284212`, Pages run `41873471649`: `/` contiene una portada 3D sin scroll; la página editorial anterior se conserva en `/inicio/`. Las rutas de las páginas existentes permanecen estables. Los antiguos fragmentos `/#…` se resuelven mediante `js/entrada-route.js`. Configuración en `MALIBU_CONFIG.entrance`, escena en `js/entrada-scene.js`, carga progresiva en `js/entrada.js` y estilos aislados en `css/entrada.css`. Ver `PORTADA_3D.md` para límites, dependencia y pruebas. El dominio muestra la nueva portada; evidencia en `PORTADA_3D.md`.
 
 La actualidad editorial adicional a las crónicas se centraliza en `js/config.js`, colección `news`. La noticia del 2026-10-28 sobre Bruno, Fernando Rizo, Rubén Pitu y Daniel Fernández en la primera preselección de Tenerife se publica en `/noticias/preseleccion-tenerife-2027/` y se destaca en «Últimas noticias». Fuente: anuncio del club en `https://www.instagram.com/malibufc__/p/DfDCLoiuvOw/`, leído el 2026-10-28. El anuncio se refiere al Campeonato Nacional AEMF de Fútbol 6 en Valladolid 2027; la convocatoria definitiva está pendiente.
 

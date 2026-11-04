@@ -1,6 +1,8 @@
 # Portada 3D, 2026-11-04
 
-Estado: publicación aprobada por Iván. Conexión GitHub recuperada y backend TLS local corregido a Schannel el 2026-11-04, sin desactivar la verificación de certificados. Preparado para despliegue y verificación LIVE. Responsable funcional: Iván.
+Estado: PUBLICADO y verificado el 2026-11-04. Commit de código `72842120958ad955fe1a8397d351fac30e463e42`, Pages run `41873471649`, conclusión success. Responsable funcional: Iván. Git local corregido a Schannel sin desactivar TLS.
+
+Verificación LIVE en `https://malibufc.es/`: escena 3D y dados separados, clic del escudo a `/inicio/`, calendario directo con Atalaya 2–4 y Se Queda aplazado, resumen con dos últimos y dos próximos programados, fragmento antiguo de Tumberos conservado y consola sin errores/avisos en las rutas comprobadas. Móvil 390x844 sin desbordamiento ni scroll. Captura local excluida de Git: `.audit/portada-live-20261104.jpg`. Gate del alcance aprobado: READY WITH EXPLICIT RISKS; siguen vigentes los límites de dispositivos físicos, analítica remota y P0 generales documentados abajo. Los estados locales y el bloqueo siguientes son evidencia histórica previa a este despliegue.
 
 ## Intento de publicación, 2026-11-04
 
