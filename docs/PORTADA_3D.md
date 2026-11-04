@@ -1,6 +1,10 @@
 # Portada 3D, 2026-11-04
 
-Estado: revisión visual aprobada por Iván y publicación autorizada expresamente el 2026-11-04. Despliegue y verificación LIVE pendientes de completar. Responsable funcional: Iván. Objetivo: una entrada distintiva al club, sin scroll y con acceso inmediato.
+Estado: revisión visual aprobada por Iván y publicación autorizada expresamente el 2026-11-04. Publicación bloqueada por conectividad con GitHub; versión aprobada guardada en el commit local `af025cd`, rama `feat/portada-3d`. Responsable funcional: Iván. Objetivo: una entrada distintiva al club, sin scroll y con acceso inmediato.
+
+## Intento de publicación, 2026-11-04
+
+Las comprobaciones geométricas, de rutas y activos pasan de nuevo. `main` remoto confirmado mediante el conector GitHub en `a68916cff6f61c0f0bcea77eea80ed7bad539445`, coincide con la base local. Git HTTPS falla con conexión reiniciada; GitHub CLI, curl y navegador tampoco consiguen acceder a GitHub. Se prueban HTTP/1.1, el backend TLS nativo y una segunda resolución DNS sin modificar ajustes persistentes. El conector permite lectura pero rechaza la creación de blobs con 403, `Resource not accessible by integration`. No se cambian permisos ni se actualiza ninguna referencia remota. No hay despliegue nuevo. El dominio sigue mostrando la portada editorial anterior, comprobado en Chrome. Reanudar desde el commit local cuando vuelva la conexión o exista una vía autorizada con escritura; comprobar otra vez la cabeza remota antes del envío.
 
 ## Dirección visual
 
