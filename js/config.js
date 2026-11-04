@@ -5,6 +5,15 @@
   Mantén orderEnabled en false hasta confirmar precio, variantes, disponibilidad y condiciones.
 */
 window.MALIBU_CONFIG = {
+  entrance: {
+    destination: "/inicio/",
+    season: "26 / 27",
+    crest: "/assets/images/club/escudo-malibu-fc.png",
+    kits: [
+      { base: "#f2e6ba", trim: "#111820", ink: "#0b1118", number: "5", sponsors: ["giroenviro.png", "la-laguna-gran-hotel.png"] },
+      { base: "#14181e", trim: "#f5edc3", ink: "#f5edc3", number: "10", sponsors: ["envite-canario.png", "alianza-bim.png"] }
+    ]
+  },
   siteReady: false,
   season: "",
   domain: "",
@@ -122,7 +131,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-1",
-        reportAnchor: "/#cronica-jornada-1",
+        reportAnchor: "/inicio/#cronica-jornada-1",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -147,7 +156,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-2",
-        reportAnchor: "/#cronica-jornada-2",
+        reportAnchor: "/inicio/#cronica-jornada-2",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -171,7 +180,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-3",
-        reportAnchor: "/#cronica-jornada-3",
+        reportAnchor: "/inicio/#cronica-jornada-3",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -195,7 +204,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-5",
-        reportAnchor: "/#cronica-jornada-5",
+        reportAnchor: "/inicio/#cronica-jornada-5",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -219,7 +228,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-4",
-        reportAnchor: "/#cronica-jornada-4",
+        reportAnchor: "/inicio/#cronica-jornada-4",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -243,7 +252,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-6",
-        reportAnchor: "/#cronica-jornada-6",
+        reportAnchor: "/inicio/#cronica-jornada-6",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -267,7 +276,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-7",
-        reportAnchor: "/#cronica-jornada-7",
+        reportAnchor: "/inicio/#cronica-jornada-7",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -291,7 +300,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-jornada-8",
-        reportAnchor: "/#cronica-jornada-8",
+        reportAnchor: "/inicio/#cronica-jornada-8",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -341,7 +350,7 @@ window.MALIBU_CONFIG = {
           ]
         },
         reportId: "cronica-2026-10-19-tumberos",
-        reportAnchor: "/#cronica-2026-10-19-tumberos",
+        reportAnchor: "/inicio/#cronica-2026-10-19-tumberos",
         ticketPrice: "0 €",
         ticketEnabled: false
       },

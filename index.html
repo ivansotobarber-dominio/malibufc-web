@@ -2,292 +2,43 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Web oficial del Malibú FC, equipo de fútbol de Tenerife, Canarias.">
-  <meta name="theme-color" content="#061a33">
-  <meta property="og:title" content="Malibú FC">
-  <meta property="og:description" content="Fútbol desde Tenerife. Web oficial del Malibú FC.">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#06121c">
+  <meta name="description" content="Malibú FC. Más que un club, una familia. Fútbol desde Tenerife, Canarias.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Malibú FC · Más que un club, una familia">
+  <meta property="og:description" content="Entra en la casa del Malibú. Fútbol desde Tenerife.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://malibufc.es/">
-  <meta property="og:image" content="https://malibufc.es/assets/images/equipo/equipo-malibu-fc.webp">
+  <meta property="og:image" content="https://malibufc.es/assets/images/equipo/temporada-2026-27/presentacion-equipaciones-2026-27.png">
   <link rel="canonical" href="https://malibufc.es/">
-  <title>Malibú FC | Web oficial</title>
-  <link rel="icon" href="assets/images/club/favicon-malibu-fc.png" type="image/png">
+  <link rel="icon" href="/assets/images/club/favicon-malibu-fc.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css?v=20261028-1">
-    <link rel="stylesheet" href="css/review.css?v=20261007-1">
-    <script defer src="js/config.js?v=20261028-2"></script>
-    <script defer src="js/app.js?v=20261028-1"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/entrada.css?v=20261104-1">
+  <script src="/js/entrada-route.js?v=20261104-1"></script>
+  <script defer src="/js/config.js?v=20261104-1"></script>
+  <script type="module" src="/js/entrada.js?v=20261104-3"></script>
+  <title>Malibú FC | Más que un club, una familia</title>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <header class="site-header" id="inicio">
-    <div class="container nav-wrap">
-      <a class="brand" href="/" aria-label="Malibú FC, inicio">
-        <img src="assets/images/club/escudo-malibu-fc.png" alt="Escudo oficial del Malibú FC" width="48" height="52">
-        <span>Malibú FC</span>
+  <main class="entry" id="entrada">
+    <header class="entry-top"><span class="wordmark">MALIBÚ FC<span class="brand-dot">.</span></span><span class="location">TENERIFE · ISLAS CANARIAS</span><span class="season">26 / 27</span></header>
+    <div class="entry-title"><p class="eyebrow">FÚTBOL · AMIGOS · MISMA PASIÓN</p><h1>Más que un club, <br><em>una familia.</em></h1></div>
+    <div class="showroom" id="showroom" data-state="fallback">
+      <div class="pitch" aria-hidden="true"><i></i></div>
+      <div class="kit-fallback" aria-hidden="true"><img src="/assets/images/productos/equipacion-oficial-malibu-fc.webp" alt=""><img src="/assets/images/productos/segunda-equipacion-malibu-fc.webp" alt=""></div>
+      <div id="scene" aria-hidden="true"></div>
+      <a class="enter-club" href="/inicio/" aria-label="Entrar a la web del Malibú FC">
+        <span class="crest-target"><img class="crest-fallback" src="/assets/images/club/escudo-malibu-fc.png" alt="Escudo oficial del Malibú FC" width="640" height="690" fetchpriority="high"></span>
+        <span class="enter-label">ENTRAR AL CLUB <span aria-hidden="true">↗</span></span>
+        <span class="enter-subtitle">Nuestra casa. Tu equipo.</span>
       </a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
-      <nav id="menu-principal" class="main-nav" aria-label="Navegación principal">
-        <a href="/#club">Club</a>
-        <a href="/plantilla/">Plantilla</a>
-        <a href="/calendario/">Calendario</a>
-        <a href="#ultimas-noticias">Noticias</a>
-        <a href="/estadisticas/">Estadísticas</a>
-        <a href="/tienda/">Tienda</a>
-        <a href="/#liga">Liga</a>
-        <a href="/#alianzas">Alianzas</a>
-        <a href="/#redes">Redes</a>
-      </nav>
+      <div class="kit-label kit-label-home"><span>01 / MARFIL & NEGRO</span><strong>Primera equipación</strong></div>
+      <div class="kit-label kit-label-away"><span>02 / NEGRO & MARFIL</span><strong>Segunda equipación</strong></div>
     </div>
-  </header>
-
-  <main id="contenido">
-    <section class="hero">
-      <div class="hero-pitch" aria-hidden="true"></div>
-      <div class="hero-interaction" aria-hidden="true"><span class="hero-ball">⚽</span></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Tenerife · Canarias · Fútbol</p>
-          <h1>Fútbol desde<br><span>Tenerife.</span></h1>
-          <p class="lead">La casa digital del Malibú FC. Equipo, identidad, equipación y actualidad del club.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="/plantilla/">Ver la plantilla</a>
-            <a class="button button-secondary" href="/calendario/">Próximos partidos</a>
-          </div>
-        </div>
-        <div class="hero-card" aria-label="Escudo oficial del Malibú FC">
-          <span class="hero-card-kicker">Club de fútbol</span>
-          <img src="assets/images/club/escudo-malibu-fc.png" alt="Escudo oficial del Malibú FC" width="320" height="344">
-          <p>Malibú FC</p>
-          <span>Tenerife · Canarias</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="matchday-strip" aria-label="Resultados recientes">
-      <div class="container matchday-inner">
-        <div class="matchday-label"><span class="live-dot" aria-hidden="true"></span><span>Resultados de la semana</span></div>
-        <div class="matchday-fixtures" id="matchday-fixtures" aria-live="polite"><p>Próximos partidos pendientes de confirmar.</p></div>
-        <a class="button button-primary matchday-calendar-link" href="/calendario/">Ver calendario</a>
-      </div>
-    </section>
-    <section class="section club-section" id="club">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">El club</p>
-          <h2>Un equipo de fútbol con identidad canaria</h2>
-        </div>
-        <div class="body-copy">
-          <p>Malibú FC es un equipo de fútbol de Tenerife, Canarias. Esta web reúne su identidad oficial, sus imágenes, su equipación y los canales vinculados al club.</p>
-          <p>El escudo, la equipación y las fotografías publicadas han sido aportados y autorizados por el club.</p>
-          <div class="identity-tags" aria-label="Identidad del club">
-            <span>Fútbol</span><span>Tenerife</span><span>Canarias</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section history-section" id="historia">
-      <div class="container history-panel">
-        <div class="history-copy">
-          <p class="eyebrow">Historia del club</p>
-          <h2>Una historia todavía por contar</h2>
-          <p>Este apartado está en construcción. Aquí se recogerán los orígenes del Malibú FC, su evolución, sus temporadas y los momentos que forman la memoria del equipo.</p>
-          <span class="status-pill">En construcción</span>
-        </div>
-        <div class="history-mark" aria-hidden="true"><span>MFC</span></div>
-      </div>
-    </section>
-
-    <section class="section latest-news-section" id="ultimas-noticias" aria-labelledby="latest-news-title">
-      <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">Actualidad del club</p><h2 id="latest-news-title">Últimas noticias</h2></div><p>Crónicas, novedades y contenidos confirmados del Malibú FC.</p></div>
-        <div class="latest-news-grid">
-          <div id="club-news-list" class="latest-match-news"></div>
-          <div id="latest-match-news" class="latest-match-news" aria-live="polite"></div>
-          <article class="latest-news-card"><p class="eyebrow">Cobertura audiovisual</p><h3>Los partidos también se viven en vídeo</h3><p>Los encuentros se grabarán con Veo Go y los clips se compartirán en los canales del club.</p><a class="text-link" href="#novedades-video">Ver novedad →</a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section report-section" id="cronicas" aria-label="Crónicas de los partidos">
-      <div class="container report-list" id="match-report-list"></div>
-    </section>
-
-    <section class="section video-news-section" id="novedades-video" aria-labelledby="video-news-title">
-      <div class="container video-news-card">
-        <div>
-          <p class="eyebrow">Nueva cobertura del club</p>
-          <h2 id="video-news-title">Los partidos también se viven en vídeo</h2>
-        </div>
-        <div class="video-news-copy">
-          <p>Esta temporada grabaremos los partidos con una cámara Veo Go para conservar cada jornada y hacer crecer el archivo audiovisual del Malibú FC.</p>
-          <p>Los partidos completos se subirán al canal de YouTube del club y los mejores clips se compartirán en sus redes sociales.</p>
-          <span class="status-pill">En preparación</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section portal-section" aria-labelledby="club-portals-title">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Área deportiva</p>
-            <h2 id="club-portals-title">Toda la información del Malibú FC</h2>
-          </div>
-          <p>Consulta la plantilla, los próximos partidos y la equipación oficial en sus páginas propias.</p>
-        </div>
-        <div class="portal-grid">
-          <a class="portal-card portal-squad" href="/plantilla/">
-            <span>Malibú Hacendado · Senior + Primera División</span><strong>Plantilla</strong><small>Jugadores, dorsales y posiciones</small>
-          </a>
-          <a class="portal-card portal-calendar" href="/calendario/">
-            <span>Malibú FC · Senior + Segunda División grupo B</span><strong>Calendario</strong><small>Partidos, resultados y entradas</small>
-          </a>
-          <a class="portal-card portal-store" href="/tienda/">
-            <span>Equipación oficial</span><strong>Tienda</strong><small>Catálogo y pedidos por WhatsApp</small>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section fan-zone" aria-labelledby="fan-zone-title">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">Zona del club</p><h2 id="fan-zone-title">Sigue el pulso del Malibú</h2></div>
-          <p>Accede rápidamente a lo que está pasando: partidos, tienda y redes oficiales.</p>
-        </div>
-        <div class="fan-tabs" role="tablist" aria-label="Información rápida del club">
-          <button class="fan-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="fan-panel-matches" id="fan-tab-matches">Partidos</button>
-          <button class="fan-tab" type="button" role="tab" aria-selected="false" aria-controls="fan-panel-shop" id="fan-tab-shop">Equipación</button>
-          <button class="fan-tab" type="button" role="tab" aria-selected="false" aria-controls="fan-panel-social" id="fan-tab-social">Redes</button>
-        </div>
-        <div class="fan-panels">
-          <div class="fan-panel is-visible" role="tabpanel" id="fan-panel-matches" aria-labelledby="fan-tab-matches"><strong>Resultados de la semana</strong><p id="fan-match-copy">Consulta los últimos resultados de los dos equipos.</p><a href="/calendario/" class="text-link">Abrir calendario <span aria-hidden="true">→</span></a></div>
-          <div class="fan-panel" role="tabpanel" id="fan-panel-shop" aria-labelledby="fan-tab-shop" hidden><strong>Viste los colores</strong><p>Consulta la equipación, accesorios y diseños de referencia del club.</p><a href="/tienda/" class="text-link">Entrar en la tienda <span aria-hidden="true">→</span></a></div>
-          <div class="fan-panel" role="tabpanel" id="fan-panel-social" aria-labelledby="fan-tab-social" hidden><strong>El partido continúa fuera del campo</strong><p>Resultados, imágenes y novedades en el Instagram oficial del equipo.</p><a href="#redes" class="text-link">Ver redes oficiales <span aria-hidden="true">→</span></a></div>
-        </div>
-      </div>
-    </section>
-    <section class="section section-dark" id="equipos">
-      <div class="container">
-        <p class="eyebrow">Días de fútbol</p>
-        <h2>El Malibú FC sobre el terreno de juego</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-card gallery-feature">
-            <img src="assets/images/equipo/temporada-2026-27/presentacion-equipaciones-2026-27.png" alt="Presentación de las equipaciones del Malibú FC y Malibú Hacendado para la temporada 2026-2027" width="1920" height="1080" loading="lazy">
-            <figcaption>Equipaciones temporada 2026/27</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img src="assets/images/equipo/temporada-2026-27/alineacion-malibu-fc-2026-10-08.jpg" alt="Alineación del Malibú FC antes de un partido" width="1600" height="900" loading="lazy">
-            <figcaption>Alineación Malibú FC</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img src="assets/images/equipo/temporada-2026-27/alineacion-malibu-hacendado-2026-10-08.jpg" alt="Alineación del Malibú Hacendado antes de un partido" width="1600" height="900" loading="lazy">
-            <figcaption>Alineación Malibú Hacendado</figcaption>
-          </figure>
-          <figure class="gallery-card gallery-feature">
-            <img src="assets/images/equipo/equipo-malibu-fc.webp" alt="Jugadores del Malibú FC reunidos en el campo durante la temporada 2025/26" width="1800" height="1350" loading="lazy">
-            <figcaption>Malibú FC · Temporada 2025/26</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img src="assets/images/equipo/equipo-malibu-fc-campo.webp" alt="Grupo del Malibú FC posando sobre el terreno de juego durante la temporada 2025/26" width="900" height="1200" loading="lazy">
-            <figcaption>El equipo en el campo · Temporada 2025/26</figcaption>
-          </figure>
-          <figure class="gallery-card">
-            <img src="assets/images/equipo/ascenso-clausura-2026.webp" alt="Cartel conmemorativo del Malibú FC aportado por el club" width="900" height="1125" loading="lazy">
-            <figcaption>Una imagen para la historia del club</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section competition-section" id="liga">
-      <div class="container competition-grid">
-        <div>
-          <p class="eyebrow">Competición</p>
-          <h2 id="competition-title">Jugamos en la Liga de la Amistad</h2>
-          <p>Consulta la competición y sigue sus canales oficiales.</p>
-        </div>
-        <div id="competition-links" class="competition-links" aria-label="Enlaces de la Liga de la Amistad"></div>
-      </div>
-    </section>
-
-    <section class="section" id="alianzas">
-      <div class="container">
-        <p class="eyebrow">Alianzas</p>
-        <h2>Entidades que apoyan al Malibú FC</h2>
-        <div class="partner-group">
-          <h3>Patrocinadores de la primera equipación</h3>
-          <div id="sponsor-grid" class="partner-grid"></div>
-        </div>
-        <div class="partner-group">
-          <h3>Patrocinadores de la segunda equipación</h3>
-          <div id="second-kit-sponsor-grid" class="partner-grid"></div>
-        </div>
-        <div class="partner-group">
-          <h3>Colaboradores</h3>
-          <div id="collaborator-grid" class="partner-grid"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-accent" id="redes">
-      <div class="container section-heading social-heading">
-        <div>
-          <p class="eyebrow">Redes sociales</p>
-          <h2>Sigue al Malibú FC</h2>
-        </div>
-        <p>Actualidad, imágenes, partidos completos y clips del Malibú FC.</p>
-      </div>
-      <div class="container">
-        <div id="social-grid" class="social-grid"></div>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="contacto">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow">Contacto</p>
-          <h2>Contacto directo con el club</h2>
-          <p>El Instagram oficial ya está disponible. Para contacto general, escribe a info@malibufc.es.</p>
-        </div>
-        <div>
-          <form class="contact-form" id="contact-form">
-            <label for="contact-name">Nombre</label>
-            <input id="contact-name" name="name" type="text" autocomplete="name" required>
-            <label for="contact-email">Correo electrónico</label>
-            <input id="contact-email" name="email" type="email" autocomplete="email" required>
-            <label for="contact-subject">Asunto</label>
-            <input id="contact-subject" name="subject" type="text" required>
-            <label for="contact-message">Mensaje</label>
-            <textarea id="contact-message" name="message" rows="5" required></textarea>
-            <button class="button button-light" type="submit">Preparar correo</button>
-            <p class="form-note">Se abrirá tu aplicación de correo con el mensaje preparado. La web no almacena los datos.</p>
-          </form>
-        </div>
-      </div>
-    </section>
+    <footer class="entry-bottom"><span>MALIBÚ HACENDADO <span class="separator">/</span> MALIBÚ FC</span><button id="motion-toggle" type="button" aria-pressed="false" hidden>Pausar movimiento</button><span class="reference-note">Equipaciones · Recreación 3D</span></footer>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="brand footer-brand">
-        <img src="assets/images/club/escudo-malibu-fc.png" alt="" width="40" height="43">
-        <span>Malibú FC</span>
-      </div>
-      <p>© <span id="current-year"></span> Malibú FC. Todos los derechos reservados.</p>
-      <nav aria-label="Enlaces legales">
-        <a href="aviso-legal.html">Aviso legal</a>
-        <a href="privacidad.html">Privacidad</a>
-        <a href="cookies.html">Cookies</a>
-        <a href="condiciones-pedido.html">Pedidos</a>
-      </nav>
-    </div>
-  </footer>
 </body>
 </html>

@@ -12,6 +12,10 @@ Prioridades: P0 bloquea un hito comprometido, P1 aporta valor inmediato, P2 mejo
 
 ## Ahora
 
+### WEB-20261104, portada 3D sin scroll
+
+Responsable: Codex; revisión funcional: Iván. Alcance confirmado en D-032. Implementación en rama `feat/portada-3d`, aprobada visualmente y autorizada para publicación por Iván el 2026-11-04. Entrada con escudo en relieve, dos equipaciones procedurales de referencia, giro por arrastre, pausa y fallback estático. Portada editorial movida a `/inicio/`, enlaces internos y crónicas actualizados. Brief, procedencia, límites y verificación en `PORTADA_3D.md`. Verificación de despliegue pendiente. No activar comercio, datos internos ni P0 de lanzamiento general.
+
 ### RES-20261028, resultados hasta la jornada 7
 
 Actualización autorizada por Iván. Completados los resultados de Kortatu (1–7), Tumberos (2–3), Nottingham (2–6) y Maximal (5–1); corregido el orden del 4–2 de Platense. Balance de ambos equipos conciliado con los marcadores. Txema ya consta 3–5 en MyGol; la clasificación de Segunda sigue mostrando un gol encajado adicional, documentado en la web. Crónica de Tumberos basada exclusivamente en la información aportada por Iván el 20/10. Estadísticas individuales parciales expresamente etiquetadas. Sin cambios de indexación ni activación comercial.

@@ -24,3 +24,9 @@ Fecha: 2026-09-17.
 | Marca de agua del canal Malibú FC | `assets/images/youtube/marca-agua-malibu-fc.png` | Cargada por Iván, según confirmación del 17-09-2026; PNG transparente derivado del escudo oficial | Canal YouTube Malibú FC; se muestra durante todo el vídeo según Studio |
 
 Los archivos sin procedencia, permiso o estado no se publican. Los cuatro logotipos recibidos quedan integrados en la portada con enlace y asignados a su equipación correspondiente; la vigencia contractual sigue siendo un dato interno pendiente.
+
+## Portada 3D local, 2026-11-04
+
+Revisión solicitada por Iván: el escudo central incorpora una interpretación escultórica en `js/entrada-crest.js`, con letras extruidas y dos dados tridimensionales de seis caras, marcas de corazón y materiales dorado/negro. No sustituye ni modifica el PNG oficial. El escudo original permanece en camisetas, fallback y resto de la web. Aprobación visual y autorización expresa de publicación recibidas el 2026-11-04, tras corregir la separación de los dados.
+
+Geometrías procedurales originales en `js/entrada-scene.js`, creadas a petición de Iván, no escaneos ni patrones oficiales. Se reutilizan las texturas autorizadas del escudo y cuatro patrocinadores, sin alterar sus archivos. Primera equipación marfil y negro, segunda negra con detalles marfil según referencia posterior aportada en el chat. Envite mantiene su URL bajo el logotipo. Fallback con las fotografías de referencia ya autorizadas. Los modelos están rotulados como recreación 3D y no habilitan ventas. Three.js local, MIT y hashes en `assets/vendor/three/PROVENANCE.md`.

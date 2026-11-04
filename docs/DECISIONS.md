@@ -1,5 +1,11 @@
 # Registro de decisiones
 
+### D-032. Entrada 3D y rutas directas
+
+Fecha: 2026-11-04. Origen: petición expresa de Iván en este chat.
+
+La dirección raíz `malibufc.es` mostrará siempre una portada 3D sin scroll, con el escudo como acceso central y las dos equipaciones. El contenido anterior se conservará en `/inicio/`; las direcciones concretas de calendario, plantilla, estadísticas, tienda y noticias permitirán entrar directamente. No recordar visitas para saltarse la portada. Preservar también enlaces antiguos con fragmento mediante envío a `/inicio/#…`. Esta decisión sustituye únicamente el papel de la raíz como resumen definido en D-022, no la arquitectura multipágina. Revisión visual aprobada y publicación autorizada expresamente por Iván el 2026-11-04, tras corregir el solapamiento de los dados.
+
 Este archivo contiene únicamente decisiones confirmadas. Los datos pendientes o las alternativas se mantienen fuera de este registro.
 
 ## 2026-07-29
