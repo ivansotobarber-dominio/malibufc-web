@@ -388,19 +388,22 @@ window.MALIBU_CONFIG = {
         home: "Atalaya F7",
         away: "Malibú FC",
         venue: "Barranco Grande",
-        statusLabel: "Próximo",
+        resultLabel: "2–4",
+        statusLabel: "Final",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
       {
         id: "2026-11-03-malibu-hacendado",
-        dateISO: "2026-11-03T20:30:00+01:00",
-        dateLabel: "Martes 3 de noviembre · 20:30",
+        originalDateISO: "2026-11-03T20:30:00+00:00",
+        dateISO: "",
+        dateLabel: "Nueva fecha por confirmar · previsto el 3 de noviembre",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Se Queda F7",
         away: "Malibú Hacendado",
         venue: "Las Delicias I",
-        statusLabel: "Próximo",
+        statusLabel: "Aplazado",
+        statusNote: "Aplazado por el luto en la liga tras el fallecimiento de Jesús de Miguel. Nueva fecha por confirmar.",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -527,15 +530,15 @@ window.MALIBU_CONFIG = {
         sourceLabel: "Ver clasificación en MyGol",
         teamUrl: "https://futbol7amistad.mygol.es/tournaments/250/teams/3604",
         teamLabel: "Ver ficha del equipo",
-        status: "Actualizado al 28/10/2026 · seis partidos",
+        status: "Actualizado al 04/11/2026 · siete partidos",
         team: "Malibú FC",
         division: "Senior + Segunda División grupo B",
-        matches: 6,
-        wins: 3,
+        matches: 7,
+        wins: 4,
         draws: 1,
         losses: 2,
-        goalsFor: 29,
-        goalsAgainst: 17,
+        goalsFor: 33,
+        goalsAgainst: 19,
         playerLeaders: [
           { name: "Fele", goals: 7, assists: null },
           { name: "Fer Rizo", goals: 4, assists: null },
@@ -547,7 +550,7 @@ window.MALIBU_CONFIG = {
           { name: "Lemai", goals: 1, assists: null },
           { name: "Ale Cartaya", goals: 1, assists: null }
         ],
-        note: "Resultados verificados en MyGol el 28/10/2026, incluido el 2–6 ante Nottingham. MyGol ya refleja el 3–5 de Txema ante Malibú confirmado por el club. Los seis marcadores suman 17 goles encajados; la clasificación de MyGol muestra 18 y queda pendiente de conciliación. Estadísticas individuales parciales: faltan goleadores y asistencias ante Txema y Nottingham."
+        note: "Victoria 2–4 ante Atalaya confirmada por el club el 04/11/2026. Balance calculado desde los siete marcadores registrados: 33 goles a favor y 19 en contra. Los seis resultados anteriores se verificaron en MyGol el 28/10/2026; en esa fecha la clasificación mostraba un gol encajado adicional, pendiente de conciliación. Estadísticas individuales parciales: faltan goleadores y asistencias ante Txema, Nottingham y Atalaya."
       }
     ]
   },

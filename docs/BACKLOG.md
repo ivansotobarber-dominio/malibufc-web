@@ -14,7 +14,7 @@ Prioridades: P0 bloquea un hito comprometido, P1 aporta valor inmediato, P2 mejo
 
 ### WEB-20261104, portada 3D sin scroll
 
-Responsable: Codex; revisión funcional: Iván. Alcance confirmado en D-032. Implementación en rama `feat/portada-3d`, aprobada visualmente y autorizada para publicación por Iván el 2026-11-04. Entrada con escudo en relieve, dos equipaciones procedurales de referencia, giro por arrastre, pausa y fallback estático. Portada editorial movida a `/inicio/`, enlaces internos y crónicas actualizados. Brief, procedencia, límites y verificación en `PORTADA_3D.md`. Commit local `af025cd`; despliegue bloqueado por conexión con GitHub y ausencia de permiso de escritura del conector alternativo. Producción sin cambios. No activar comercio, datos internos ni P0 de lanzamiento general.
+Responsable: Codex; revisión funcional: Iván. Alcance confirmado en D-032. Implementación en rama `feat/portada-3d`, aprobada visualmente y autorizada para publicación por Iván el 2026-11-04. Entrada con escudo en relieve, dos equipaciones procedurales de referencia, giro por arrastre, pausa y fallback estático. Portada editorial movida a `/inicio/`, enlaces internos y crónicas actualizados. Brief, procedencia, límites y verificación en `PORTADA_3D.md`. Conectividad recuperada; backend TLS del repositorio corregido a Schannel. Publicación autorizada, pendiente de comprobación LIVE. Se incorporan además el 2–4 de Atalaya y el aplazamiento de Se Queda confirmados por Iván el 04/11, con balance de Segunda recalculado y aplazados excluidos del próximo encuentro. No activar comercio, datos internos ni P0 de lanzamiento general.
 
 ### RES-20261028, resultados hasta la jornada 7
 

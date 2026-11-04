@@ -1,6 +1,6 @@
 # Portada 3D, 2026-11-04
 
-Estado: revisión visual aprobada por Iván y publicación autorizada expresamente el 2026-11-04. Publicación bloqueada por conectividad con GitHub; versión aprobada guardada en el commit local `af025cd`, rama `feat/portada-3d`. Responsable funcional: Iván. Objetivo: una entrada distintiva al club, sin scroll y con acceso inmediato.
+Estado: publicación aprobada por Iván. Conexión GitHub recuperada y backend TLS local corregido a Schannel el 2026-11-04, sin desactivar la verificación de certificados. Preparado para despliegue y verificación LIVE. Responsable funcional: Iván.
 
 ## Intento de publicación, 2026-11-04
 

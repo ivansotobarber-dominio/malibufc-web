@@ -262,6 +262,10 @@
           const finalStatus = document.createElement("strong");
           finalStatus.textContent = "Partido disputado";
           ticket.appendChild(finalStatus);
+        } else if (event.statusLabel === "Aplazado") {
+          const postponedStatus = document.createElement("strong");
+          postponedStatus.textContent = "Pendiente de reprogramación";
+          ticket.appendChild(postponedStatus);
         } else {
           const price = document.createElement("strong");
           price.textContent = text(event.ticketPrice, "0 €");
@@ -293,6 +297,12 @@
           card.appendChild(demo);
         }
         card.append(meta, match, footer);
+        if (event.statusNote) {
+          const note = document.createElement("p");
+          note.className = "match-note";
+          note.textContent = text(event.statusNote);
+          card.appendChild(note);
+        }
         calendarGrid.appendChild(card);
       });
     }
@@ -543,7 +553,7 @@
       .filter(Boolean);
     const nextByTeam = clubTeams
       .map((team) => matchdays
-        .filter((event) => event.statusLabel !== "Final" && eventBelongsTo(event, team))
+        .filter((event) => event.statusLabel === "Próximo" && event.dateISO && eventBelongsTo(event, team))
         .sort((a, b) => new Date(a.dateISO || 0) - new Date(b.dateISO || 0))[0])
       .filter(Boolean);
     const homepageMatchdays = [...latestByTeam, ...nextByTeam];
