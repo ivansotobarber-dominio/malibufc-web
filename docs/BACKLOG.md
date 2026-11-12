@@ -12,6 +12,10 @@ Prioridades: P0 bloquea un hito comprometido, P1 aporta valor inmediato, P2 mejo
 
 ## Ahora
 
+### RES-20261112, Servicios Unión
+
+Preparado localmente: resultado 5–3 de Malibú Hacendado ante Servicios Unión F7, crónica y balance de ocho partidos. Reparto oficial del club incorporado sin sustituirlo por MyGol; procedencia en `PROJECT_CONTEXT.md`. Pendientes asistencias y participantes completos en `CONTENT_PENDING.md`. Verificación: sintaxis JS, `tools/check-results.mjs`, `tools/check-entry.mjs` y `git diff --check` correctos; sin prueba visual nueva. Publicación no realizada en este bloque.
+
 ### WEB-20261104, portada 3D sin scroll
 
 Responsable: Codex; revisión funcional: Iván. Alcance confirmado en D-032. Implementación en rama `feat/portada-3d`, aprobada visualmente y autorizada para publicación por Iván el 2026-11-04. Entrada con escudo en relieve, dos equipaciones procedurales de referencia, giro por arrastre, pausa y fallback estático. Portada editorial movida a `/inicio/`, enlaces internos y crónicas actualizados. Brief, procedencia, límites y verificación en `PORTADA_3D.md`. Conectividad recuperada; backend TLS del repositorio corregido a Schannel. PUBLICADO en `7284212`, Pages run `41873471649` completado con éxito y verificación LIVE realizada. Ver evidencia en `PORTADA_3D.md`. Se incorporan además el 2–4 de Atalaya y el aplazamiento de Se Queda confirmados por Iván el 04/11, con balance de Segunda recalculado y aplazados excluidos del próximo encuentro. No activar comercio, datos internos ni P0 de lanzamiento general.

@@ -2,6 +2,10 @@
 
 Este documento concentra las aportaciones necesarias. No deben sustituirse por supuestos.
 
+### Servicios Unión, 10/11/2026
+
+Resultado, goleadores y menciones recibidos, ver `PROJECT_CONTEXT.md`. Pendientes: asistencias y lista completa de participantes. No deducir asistencias cero ni PJ de toda la plantilla. Los goleadores de Kortatu y Maximal siguen pendientes, por lo que los acumulados individuales de Primera son parciales.
+
 ## Imprescindible para publicar
 
 ### Dominio y accesos

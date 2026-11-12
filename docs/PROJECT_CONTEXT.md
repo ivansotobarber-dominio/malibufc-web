@@ -10,6 +10,8 @@ El mandato y la dirección estratégica se mantienen en `docs/MASTER_PLAN.md`, y
 
 ## Contexto funcional confirmado
 
+Actualización deportiva del 12/11/2026, fuente: Iván, información oficial del club. Malibú Hacendado ganó 5–3 a Servicios Unión F7 el martes 10/11. Goles: Iván Soto (Wiwi), Nacho Arias (Nay), Ginés y Fer Rizo x2. Nay es Nacho Arias, identificado en la plantilla existente como Ignacio Arias Arias; no se crea otro jugador. Esta corrección del club prevalece sobre la atribución de goleadores de MyGol para este encuentro. MVP: Ginés. Crack: Nay por su actuación por la izquierda. El liderazgo de Fer en goles y MVPs se atribuye al club, no a una comprobación actual de las tablas de MyGol. Balance recalculado: ocho partidos, seis victorias, dos derrotas, 32 goles a favor y 16 en contra. Datos individuales aún parciales; no se incrementan PJ individuales sin lista completa de participantes.
+
 El objetivo inmediato es desarrollar, publicar y mantener la web oficial del Malibú FC con coste fijo mínimo. El Malibú FC es un equipo de fútbol de Tenerife, Canarias. El dominio principal confirmado es `malibufc.es`, registrado en OVHcloud, y la publicación se realizará mediante GitHub Pages.
 
 La primera versión debe permitir presentar el club y, cuando exista información validada, su plantilla pública, calendario, partidos, patrocinadores y catálogo de productos. Los pedidos se iniciarán mediante WhatsApp, serán confirmados manualmente por el club y se pagarán posteriormente por Bizum.

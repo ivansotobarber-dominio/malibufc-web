@@ -421,13 +421,32 @@ window.MALIBU_CONFIG = {
       },
       {
         id: "2026-11-10-malibu-hacendado",
-        dateISO: "2026-11-10T21:30:00+01:00",
+        dateISO: "2026-11-10T21:30:00+00:00",
         dateLabel: "Martes 10 de noviembre · 21:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú Hacendado",
         away: "Servicios Unión F7",
         venue: "Las Delicias I",
-        statusLabel: "Próximo",
+        resultLabel: "5–3",
+        statusLabel: "Final",
+        report: {
+          title: "Ginés lidera y Nay desborda en una nueva victoria",
+          text: "Malibú Hacendado ganó 5–3 a Servicios Unión F7 el martes 10 de noviembre en Las Delicias I. Ginés fue el MVP y Nacho Arias, Nay, destacó como el crack del partido, siendo un puñal por la izquierda. Fer Rizo firmó un doblete; Wiwi, Nay y Ginés completaron los cinco goles. Según la información del club, Fer sigue liderando las tablas de goleadores y MVPs. El reparto de goles corresponde a la información oficial facilitada por el club, que corrige la atribución de MyGol.",
+          awards: [
+            { label: "MVP", player: "Ginés", detail: "MVP del encuentro y autor de un gol." },
+            { label: "El crack", player: "Nacho Arias (Nay)", detail: "Un puñal por la izquierda y un gol." },
+            { label: "El doblete", player: "Fer Rizo", detail: "Dos goles en la victoria." }
+          ]
+        },
+        reportId: "cronica-2026-11-10-servicios-union",
+        reportAnchor: "/inicio/#cronica-2026-11-10-servicios-union",
+        // Corrección oficial del club, 12/11/2026: prevalece sobre MyGol para este partido.
+        scorers: [
+          { name: "Iván Soto (Wiwi)", goals: 1 },
+          { name: "Nacho Arias (Nay)", goals: 1 },
+          { name: "Ginés", goals: 1 },
+          { name: "Fer Rizo", goals: 2 }
+        ],
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -505,22 +524,25 @@ window.MALIBU_CONFIG = {
         sourceLabel: "Ver clasificación en MyGol",
         teamUrl: "https://futbol7amistad.mygol.es/tournaments/208/teams/3396",
         teamLabel: "Ver ficha del equipo",
-        status: "Actualizado al 28/10/2026 · siete partidos",
+        status: "Actualizado al 12/11/2026 · ocho partidos",
         team: "Malibú Hacendado",
         division: "Senior + Primera División",
-        matches: 7,
-        wins: 5,
+        matches: 8,
+        wins: 6,
         draws: 0,
         losses: 2,
-        goalsFor: 27,
-        goalsAgainst: 13,
+        goalsFor: 32,
+        goalsAgainst: 16,
         playerLeaders: [
-          { name: "Fer Rizo", goals: 5, assists: 1 },
+          { name: "Fer Rizo", goals: 7, assists: 1 },
           { name: "Fele", goals: 6, assists: 1 },
           { name: "Pitu", goals: 3, assists: 0 },
-          { name: "Javi Pérez de la Rosa", goals: 1, assists: null }
+          { name: "Javi Pérez de la Rosa", goals: 1, assists: null },
+          { name: "Iván Soto (Wiwi)", goals: 1, assists: null },
+          { name: "Nacho Arias (Nay)", goals: 1, assists: null },
+          { name: "Ginés", goals: 1, assists: null }
         ],
-        note: "Resultados y balance verificados en MyGol el 28/10/2026, incluido el 5–1 ante Maximal Pádel. Estadísticas individuales parciales: incorporados los goles de Fer Rizo y Fele y la asistencia de Fer ante Tumberos, confirmados por el club. Faltan los goleadores y asistencias ante Kortatu y Maximal; no se estiman datos."
+        note: "Incorporada la victoria 5–3 ante Servicios Unión F7 del 10/11/2026. Goles confirmados por el club el 12/11: Wiwi, Nacho Arias (Nay), Ginés y Fer Rizo x2. Este reparto oficial del club prevalece sobre la atribución de MyGol. Balance calculado desde los ocho marcadores registrados; Se Queda sigue aplazado y no computa. Estadísticas individuales parciales, no equivalen a la clasificación de goleadores de la liga: faltan goles y asistencias ante Kortatu y Maximal, y las asistencias ante Servicios Unión. No se estiman datos."
       },
       {
         id: "2026-27-malibu-fc",

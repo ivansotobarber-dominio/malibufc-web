@@ -25,5 +25,16 @@ assert.equal(postponed.statusLabel, 'Aplazado');
 assert(!postponed.dateISO && !postponed.resultLabel && !postponed.report);
 assert(postponed.originalDateISO && postponed.statusNote);
 const next = calendar.events.filter(e => e.statusLabel === 'Próximo' && e.dateISO && [e.home, e.away].includes('Malibú Hacendado')).sort((a,b) => new Date(a.dateISO) - new Date(b.dateISO))[0];
-assert.equal(next.id, '2026-11-10-malibu-hacendado');
+assert.equal(next.id, '2026-11-19-malibu-hacendado');
 console.log('PASS: aplazado sin marcador ni nueva fecha y fuera de próximos encuentros.');
+
+const union = calendar.events.find(e => e.id === '2026-11-10-malibu-hacendado');
+assert.equal(union.statusLabel, 'Final');
+assert.equal(union.resultLabel, '5–3');
+assert.equal(union.scorers.reduce((sum, player) => sum + player.goals, 0), 5);
+assert.equal(union.scorers.find(p => p.name === 'Nacho Arias (Nay)').goals, 1);
+assert.equal(union.scorers.find(p => p.name === 'Fer Rizo').goals, 2);
+assert.equal(union.reportAnchor, `/inicio/#${union.reportId}`);
+assert(union.report.text.includes('corrige la atribución de MyGol'));
+assert.equal(union.report.awards.find(a => a.label === 'MVP').player, 'Ginés');
+console.log('PASS: Servicios Unión, cinco goles oficiales del club y crónica enlazada.');
