@@ -14,6 +14,8 @@ Prioridades: P0 bloquea un hito comprometido, P1 aporta valor inmediato, P2 mejo
 
 ### RES-20261203, calendario y balances al día
 
+PUBLICADO Y VERIFICADO EN LIVE el 03/12/2026: commit `1b81d04`, Pages run `47114762614` finalizado correctamente. Configuración, JavaScript y las tres páginas afectadas responden HTTP 200 y coinciden con la versión local. Calendario y estadísticas comprobados en el dominio mediante navegador, con 19 resultados finales y los balances 43–18 y 45–24. La verificación en dominio cierra el pendiente de publicación descrito en la preparación siguiente.
+
 Autorizado por Iván: actualizar calendario y estadísticas con todos los resultados conocidos mientras completa las crónicas. Implementados cuatro resultados adicionales, el cierre del aplazado de Se Queda, las tres fechas programadas de diciembre y la corrección horaria de Canarias. Diecinueve resultados finales conciliados con los balances de ambos equipos; nueve crónicas pendientes. Procedencia y estado vigente en `PROJECT_CONTEXT.md`, aportaciones pendientes en `CONTENT_PENDING.md`. Conservados los datos individuales confirmados y señalada su cobertura parcial. Sin cambios en pagos, vestuario privado, comercio, permisos o indexación. Pruebas automáticas de sumas, unicidad, fechas, resultados, crónicas y 175 enlaces correctas. Revisados calendario y estadísticas en navegador, resumen de portada y vista móvil 390x844 sin desbordamiento ni errores de consola observados. Veredicto acotado: READY WITH EXPLICIT RISKS, con los bloqueos históricos de lanzamiento general abiertos y sin ampliar funcionalidades. Publicación pendiente de verificar en el dominio. Reversión mediante revert del commit de esta actualización.
 
 ### RES-20261112, Servicios Unión
