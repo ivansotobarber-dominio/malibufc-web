@@ -110,16 +110,21 @@ window.MALIBU_CONFIG = {
 
   calendar: {
     demoMode: false,
+    verifiedOn: "2026-12-03",
+    sourceUrls: [
+      "https://futbol7amistad.mygol.es/tournaments/208/teams/3396",
+      "https://futbol7amistad.mygol.es/tournaments/250/teams/3604"
+    ],
     events: [
       {
         id: "2026-09-14-malibu-hacendado",
         dateISO: "2026-09-14T20:30:00+01:00",
         dateLabel: "Lunes 14 de septiembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
-        home: "Malibú Hacendado",
-        away: "Porto Restaurante Altagay",
-        venue: "Santa María del Mar",
-        resultLabel: "3–1",
+        home: "Porto F7 Clinica Dentta",
+        away: "Malibú Hacendado",
+        venue: "Sta. María I",
+        resultLabel: "1–3",
         statusLabel: "Final",
         report: {
           title: "Bruno sostuvo al equipo y Pitu cerró la victoria",
@@ -142,7 +147,7 @@ window.MALIBU_CONFIG = {
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú FC",
         away: "Mil Leches",
-        venue: "Las Delicias",
+        venue: "Las Delicias II",
         resultLabel: "11–1",
         statusLabel: "Final",
         report: {
@@ -162,12 +167,12 @@ window.MALIBU_CONFIG = {
       },
       {
         id: "2026-09-21-malibu-hacendado",
-        dateISO: "2026-09-21",
-        dateLabel: "Lunes 21 de septiembre · hora no indicada",
+        dateISO: "2026-09-21T21:30:00+01:00",
+        dateLabel: "Lunes 21 de septiembre · 21:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú Hacendado",
         away: "Canary Island F7",
-        venue: "Montaña Pacho",
+        venue: "Montaña Pacho VII",
         resultLabel: "5–3",
         statusLabel: "Final",
         report: {
@@ -396,26 +401,28 @@ window.MALIBU_CONFIG = {
       {
         id: "2026-11-03-malibu-hacendado",
         originalDateISO: "2026-11-03T20:30:00+00:00",
-        dateISO: "",
-        dateLabel: "Nueva fecha por confirmar · previsto el 3 de noviembre",
+        dateISO: "2026-11-26T20:30:00+00:00",
+        dateLabel: "Jueves 26 de noviembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Se Queda F7",
         away: "Malibú Hacendado",
-        venue: "Las Delicias I",
-        statusLabel: "Aplazado",
-        statusNote: "Aplazado por el luto en la liga tras el fallecimiento de Jesús de Miguel. Nueva fecha por confirmar.",
+        venue: "El Tablero I",
+        resultLabel: "1–5",
+        statusLabel: "Final",
+        statusNote: "Disputado el 26 de noviembre tras el aplazamiento por el luto en la liga. Crónica pendiente.",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
       {
         id: "2026-11-05-malibu-fc",
-        dateISO: "2026-11-05T20:30:00+01:00",
+        dateISO: "2026-11-05T20:30:00+00:00",
         dateLabel: "Jueves 5 de noviembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú FC",
         away: "CAD FC7",
         venue: "Montaña Pacho VI",
-        statusLabel: "Próximo",
+        resultLabel: "4–3",
+        statusLabel: "Final",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
@@ -452,32 +459,34 @@ window.MALIBU_CONFIG = {
       },
       {
         id: "2026-11-12-malibu-fc",
-        dateISO: "2026-11-12T20:30:00+01:00",
+        dateISO: "2026-11-12T20:30:00+00:00",
         dateLabel: "Jueves 12 de noviembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
-        home: "FC Sin Dar Rodeos",
+        home: "FC Sin Dar Rodeos F7",
         away: "Malibú FC",
         venue: "Las Delicias I",
-        statusLabel: "Próximo",
+        resultLabel: "2–8",
+        statusLabel: "Final",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
       {
         id: "2026-11-19-malibu-hacendado",
-        dateISO: "2026-11-19T20:30:00+01:00",
+        dateISO: "2026-11-19T20:30:00+00:00",
         dateLabel: "Jueves 19 de noviembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Atlético Norte F7",
         away: "Malibú Hacendado",
         venue: "Las Delicias II",
-        statusLabel: "Próximo",
+        resultLabel: "1–6",
+        statusLabel: "Final",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
       {
         id: "2026-11-26-malibu-hacendado",
-        dateISO: "2026-11-26T21:30:00+01:00",
-        dateLabel: "Jueves 26 de noviembre · 21:30",
+        dateISO: "2026-12-03T21:30:00+00:00",
+        dateLabel: "Jueves 3 de diciembre · 21:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú Hacendado",
         away: "Dream Team F7",
@@ -488,20 +497,20 @@ window.MALIBU_CONFIG = {
       },
       {
         id: "2026-12-01-malibu-hacendado",
-        dateISO: "2026-12-01T21:30:00+01:00",
-        dateLabel: "Martes 1 de diciembre · 21:30",
+        dateISO: "2026-12-10T21:30:00+00:00",
+        dateLabel: "Jueves 10 de diciembre · 21:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "La Vaskita Tejina F7",
         away: "Malibú Hacendado",
-        venue: "Sta. María I",
+        venue: "El Tablero II",
         statusLabel: "Próximo",
         ticketPrice: "0 €",
         ticketEnabled: false
       },
       {
         id: "2026-12-10-malibu-hacendado",
-        dateISO: "2026-12-10T20:30:00+01:00",
-        dateLabel: "Jueves 10 de diciembre · 20:30",
+        dateISO: "2026-12-17T20:30:00+00:00",
+        dateLabel: "Jueves 17 de diciembre · 20:30",
         competition: "Torneo Apertura · Liga de la Amistad",
         home: "Malibú Hacendado",
         away: "Marrero Team FT Obras y Servicios F7",
@@ -524,15 +533,15 @@ window.MALIBU_CONFIG = {
         sourceLabel: "Ver clasificación en MyGol",
         teamUrl: "https://futbol7amistad.mygol.es/tournaments/208/teams/3396",
         teamLabel: "Ver ficha del equipo",
-        status: "Actualizado al 12/11/2026 · ocho partidos",
+        status: "Actualizado al 03/12/2026 · diez partidos",
         team: "Malibú Hacendado",
         division: "Senior + Primera División",
-        matches: 8,
-        wins: 6,
+        matches: 10,
+        wins: 8,
         draws: 0,
         losses: 2,
-        goalsFor: 32,
-        goalsAgainst: 16,
+        goalsFor: 43,
+        goalsAgainst: 18,
         playerLeaders: [
           { name: "Fer Rizo", goals: 7, assists: 1 },
           { name: "Fele", goals: 6, assists: 1 },
@@ -542,7 +551,7 @@ window.MALIBU_CONFIG = {
           { name: "Nacho Arias (Nay)", goals: 1, assists: null },
           { name: "Ginés", goals: 1, assists: null }
         ],
-        note: "Incorporada la victoria 5–3 ante Servicios Unión F7 del 10/11/2026. Goles confirmados por el club el 12/11: Wiwi, Nacho Arias (Nay), Ginés y Fer Rizo x2. Este reparto oficial del club prevalece sobre la atribución de MyGol. Balance calculado desde los ocho marcadores registrados; Se Queda sigue aplazado y no computa. Estadísticas individuales parciales, no equivalen a la clasificación de goleadores de la liga: faltan goles y asistencias ante Kortatu y Maximal, y las asistencias ante Servicios Unión. No se estiman datos."
+        note: "Balance calculado a partir de diez resultados finales, contrastados con MyGol el 03/12/2026, incluidos Atlético Norte (1–6) y Se Queda (1–5, disputado el 26/11). Estadísticas individuales parciales: faltan goleadores de Kortatu, Maximal, Atlético Norte y Se Queda, además de asistencias y participantes por completar. El reparto de los cinco goles de Servicios Unión es el oficial del club: Wiwi, Nacho Arias (Nay), Ginés y Fer Rizo x2, y prevalece sobre MyGol. Estos acumulados individuales no equivalen a la clasificación de goleadores de la liga; no se estiman datos."
       },
       {
         id: "2026-27-malibu-fc",
@@ -552,15 +561,15 @@ window.MALIBU_CONFIG = {
         sourceLabel: "Ver clasificación en MyGol",
         teamUrl: "https://futbol7amistad.mygol.es/tournaments/250/teams/3604",
         teamLabel: "Ver ficha del equipo",
-        status: "Actualizado al 04/11/2026 · siete partidos",
+        status: "Actualizado al 03/12/2026 · nueve partidos",
         team: "Malibú FC",
         division: "Senior + Segunda División grupo B",
-        matches: 7,
-        wins: 4,
+        matches: 9,
+        wins: 6,
         draws: 1,
         losses: 2,
-        goalsFor: 33,
-        goalsAgainst: 19,
+        goalsFor: 45,
+        goalsAgainst: 24,
         playerLeaders: [
           { name: "Fele", goals: 7, assists: null },
           { name: "Fer Rizo", goals: 4, assists: null },
@@ -572,7 +581,7 @@ window.MALIBU_CONFIG = {
           { name: "Lemai", goals: 1, assists: null },
           { name: "Ale Cartaya", goals: 1, assists: null }
         ],
-        note: "Victoria 2–4 ante Atalaya confirmada por el club el 04/11/2026. Balance calculado desde los siete marcadores registrados: 33 goles a favor y 19 en contra. Los seis resultados anteriores se verificaron en MyGol el 28/10/2026; en esa fecha la clasificación mostraba un gol encajado adicional, pendiente de conciliación. Estadísticas individuales parciales: faltan goleadores y asistencias ante Txema, Nottingham y Atalaya."
+        note: "Balance calculado a partir de nueve resultados finales, contrastados con MyGol el 03/12/2026, incluidos CAD (4–3) y Sin Dar Rodeos (2–8). Se conservan las correcciones oficiales del club: victoria 3–5 ante Txema y 2–4 ante Atalaya. Estos totales proceden de los marcadores, no de la tabla de clasificación de la liga. Estadísticas individuales parciales: faltan goleadores de Txema, Nottingham, Atalaya, CAD y Sin Dar Rodeos, además de asistencias y participantes por completar. No se estiman datos."
       }
     ]
   },

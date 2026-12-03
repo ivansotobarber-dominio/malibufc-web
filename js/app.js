@@ -211,7 +211,8 @@
       empty.textContent = "El calendario se publicará cuando estén confirmados los próximos partidos.";
       calendarGrid.appendChild(empty);
     } else {
-      events.forEach((event) => {
+      // Los identificadores se conservan al reprogramar; ordenar por fecha real.
+      [...events].sort((a, b) => new Date(a.dateISO || '9999-12-31') - new Date(b.dateISO || '9999-12-31')).forEach((event) => {
         const card = document.createElement("article");
         card.className = "match-card";
 
@@ -787,7 +788,7 @@
         const leaders = document.createElement("div");
         leaders.className = "season-stat-leaders";
         const leadersTitle = document.createElement("h3");
-        leadersTitle.textContent = "Producción ofensiva confirmada";
+        leadersTitle.textContent = "Producción ofensiva confirmada · datos parciales";
         leaders.appendChild(leadersTitle);
         (Array.isArray(season.playerLeaders) ? season.playerLeaders : []).forEach((leader) => {
           const row = document.createElement("div");

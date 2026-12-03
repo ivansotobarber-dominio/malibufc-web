@@ -20,13 +20,47 @@ for (const season of statistics.seasons) {
   for (const key of Object.keys(totals)) assert.equal(season[key], totals[key], `${season.team}: ${key}`);
   console.log(`PASS: ${season.team} ${JSON.stringify(totals)}`);
 }
-const postponed = calendar.events.find(e => e.id === '2026-11-03-malibu-hacendado');
-assert.equal(postponed.statusLabel, 'Aplazado');
-assert(!postponed.dateISO && !postponed.resultLabel && !postponed.report);
-assert(postponed.originalDateISO && postponed.statusNote);
+assert.equal(calendar.verifiedOn, '2026-12-03');
+assert.equal(new Set(calendar.events.map(e => e.id)).size, calendar.events.length);
+assert.equal(calendar.events.filter(e => e.statusLabel === 'Final').length, 19);
+assert.equal(calendar.events.filter(e => e.statusLabel === 'Final' && !e.report).length, 9);
+const rescheduled = calendar.events.find(e => e.id === '2026-11-03-malibu-hacendado');
+assert.equal(rescheduled.statusLabel, 'Final');
+assert.equal(rescheduled.dateISO, '2026-11-26T20:30:00+00:00');
+assert.equal(rescheduled.resultLabel, '1–5');
+assert.equal(rescheduled.venue, 'El Tablero I');
+assert.equal(rescheduled.originalDateISO, '2026-11-03T20:30:00+00:00');
+assert(!rescheduled.report);
+for (const [id, score] of [
+  ['2026-11-05-malibu-fc', '4–3'],
+  ['2026-11-12-malibu-fc', '2–8'],
+  ['2026-11-19-malibu-hacendado', '1–6'],
+  ['2026-10-15-malibu-fc', '3–5'],
+  ['2026-10-29-malibu-fc', '2–4']
+]) {
+  const event = calendar.events.find(e => e.id === id);
+  assert.equal(event.statusLabel, 'Final');
+  assert.equal(event.resultLabel, score);
+  assert(!event.report, `${id}: no inventar crónicas`);
+}
+const scheduled = calendar.events.filter(e => e.statusLabel === 'Próximo');
+assert.equal(scheduled.length, 3);
+assert.deepEqual(Array.from(scheduled, e => e.dateISO).sort(), [
+  '2026-12-03T21:30:00+00:00',
+  '2026-12-10T21:30:00+00:00',
+  '2026-12-17T20:30:00+00:00'
+]);
+assert(scheduled.every(e => !e.resultLabel && !e.report));
+assert(!scheduled.some(e => [e.home, e.away].includes('Malibú FC')));
+for (const event of calendar.events) {
+  assert(Number.isFinite(Date.parse(event.dateISO)), `${event.id}: fecha válida`);
+  const time = new Intl.DateTimeFormat('es-ES', { timeZone: 'Atlantic/Canary', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(event.dateISO));
+  assert(event.dateLabel.endsWith(time), `${event.id}: hora canaria ${time}`);
+}
 const next = calendar.events.filter(e => e.statusLabel === 'Próximo' && e.dateISO && [e.home, e.away].includes('Malibú Hacendado')).sort((a,b) => new Date(a.dateISO) - new Date(b.dateISO))[0];
-assert.equal(next.id, '2026-11-19-malibu-hacendado');
-console.log('PASS: aplazado sin marcador ni nueva fecha y fuera de próximos encuentros.');
+assert.equal(next.away, 'Dream Team F7');
+assert.equal(next.dateISO, '2026-12-03T21:30:00+00:00');
+console.log('PASS: 19 resultados, nueve crónicas pendientes, tres próximas fechas y zona horaria canaria.');
 
 const union = calendar.events.find(e => e.id === '2026-11-10-malibu-hacendado');
 assert.equal(union.statusLabel, 'Final');

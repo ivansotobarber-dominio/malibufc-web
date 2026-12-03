@@ -2,6 +2,24 @@
 
 Este documento concentra las aportaciones necesarias. No deben sustituirse por supuestos.
 
+### Crónicas y actas pendientes al 03/12/2026
+
+Resultados ya contrastados, ver `PROJECT_CONTEXT.md`. Faltan nueve crónicas, que Iván está completando:
+
+| Equipo | Fecha | Partido, local primero | Resultado |
+|---|---|---|---|
+| Hacendado | 13/10 | Kortatu AFC – Malibú Hacendado | 1–7 |
+| FC | 15/10 | Txema F7 – Malibú FC | 3–5 |
+| FC | 22/10 | Malibú FC – Nottingham Prisas F7 | 2–6 |
+| Hacendado | 27/10 | Malibú Hacendado – Maximal Padel F.C. F7 | 5–1 |
+| FC | 29/10 | Atalaya F7 – Malibú FC | 2–4 |
+| FC | 05/11 | Malibú FC – CAD FC7 | 4–3 |
+| FC | 12/11 | FC Sin Dar Rodeos F7 – Malibú FC | 2–8 |
+| Hacendado | 19/11 | Atlético Norte F7 – Malibú Hacendado | 1–6 |
+| Hacendado | 26/11 | Se Queda F7 – Malibú Hacendado | 1–5 |
+
+Para cada uno: relato, goleadores, asistencias, menciones y participantes. No inferir PJ, asistencias cero ni reparto de goles desde el marcador. Servicios Unión ya tiene crónica publicada; no vuelve a incluirse entre las pendientes. Las antiguas referencias a Se Queda aplazado y balances parciales quedan sustituidas por la actualización del 03/12.
+
 ### Servicios Unión, 10/11/2026
 
 Resultado, goleadores y menciones recibidos, ver `PROJECT_CONTEXT.md`. Pendientes: asistencias y lista completa de participantes. No deducir asistencias cero ni PJ de toda la plantilla. Los goleadores de Kortatu y Maximal siguen pendientes, por lo que los acumulados individuales de Primera son parciales.
