@@ -14,6 +14,8 @@ Prioridades: P0 bloquea un hito comprometido, P1 aporta valor inmediato, P2 mejo
 
 ### RES-20261112, Servicios Unión
 
+Publicación autorizada por Iván el 03/12/2026. Entrega aislada de la rama del vestuario privado. Crónica enlazada desde calendario y últimas noticias, con los cinco goles oficiales del club. Corregida la animación de entrada de secciones largas para evitar crónicas invisibles en móvil. No se actualizan aquí los demás resultados pendientes ni se presenta el balance parcial como una conciliación completa de diciembre. Despliegue y comprobación pública pendientes de completar.
+
 Preparado localmente: resultado 5–3 de Malibú Hacendado ante Servicios Unión F7, crónica y balance de ocho partidos. Reparto oficial del club incorporado sin sustituirlo por MyGol; procedencia en `PROJECT_CONTEXT.md`. Pendientes asistencias y participantes completos en `CONTENT_PENDING.md`. Verificación: sintaxis JS, `tools/check-results.mjs`, `tools/check-entry.mjs` y `git diff --check` correctos; sin prueba visual nueva. Publicación no realizada en este bloque.
 
 ### WEB-20261104, portada 3D sin scroll

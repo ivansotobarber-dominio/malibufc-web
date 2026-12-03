@@ -431,7 +431,7 @@ window.MALIBU_CONFIG = {
         statusLabel: "Final",
         report: {
           title: "Ginés lidera y Nay desborda en una nueva victoria",
-          text: "Malibú Hacendado ganó 5–3 a Servicios Unión F7 el martes 10 de noviembre en Las Delicias I. Ginés fue el MVP y Nacho Arias, Nay, destacó como el crack del partido, siendo un puñal por la izquierda. Fer Rizo firmó un doblete; Wiwi, Nay y Ginés completaron los cinco goles. Según la información del club, Fer sigue liderando las tablas de goleadores y MVPs. El reparto de goles corresponde a la información oficial facilitada por el club, que corrige la atribución de MyGol.",
+          text: "Malibú Hacendado ganó 5–3 a Servicios Unión F7 el martes 10 de noviembre en Las Delicias I. Ginés fue el MVP y Nacho Arias, Nay, destacó como el crack del partido, siendo un puñal por la izquierda. Fer Rizo firmó un doblete; Wiwi, Nay y Ginés completaron los cinco goles. Según la información del club al cierre de aquella jornada, Fer seguía liderando las tablas de goleadores y MVPs. El reparto de goles corresponde a la información oficial facilitada por el club, que corrige la atribución de MyGol.",
           awards: [
             { label: "MVP", player: "Ginés", detail: "MVP del encuentro y autor de un gol." },
             { label: "El crack", player: "Nacho Arias (Nay)", detail: "Un puñal por la izquierda y un gol." },
